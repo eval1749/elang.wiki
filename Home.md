@@ -26,3 +26,16 @@ solutions = [
 ]
 cache_dir = None
 ```
+
+## build/win_toolchain.json
+```
+{
+  "runtime_dirs": [
+    "d:\\src\\depot_tools\\win_toolchain\\vs2013_files\\sys64",   
+    "d:\\src\\depot_tools\\win_toolchain\\vs2013_files\\sys32"
+  ], 
+  "path": "d:\\src\\depot_tools\\win_toolchain\\vs2013_files", "version": "2013", 
+  "wdk": "d:\\src\\depot_tools\\win_toolchain\\vs2013_files\\wdk", 
+  "win8sdk": "d:\\src\\depot_tools\\win_toolchain\\vs2013_files\\win8sdk"
+}
+```
