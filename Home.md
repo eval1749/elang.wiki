@@ -39,3 +39,18 @@ cache_dir = None
   "win8sdk": "d:\\src\\depot_tools\\win_toolchain\\vs2013_files\\win8sdk"
 }
 ```
+
+## Work around for non-depot_tools toolchain
+http://crrev.com/789303002
+
+```
+set DEPOT_TOOLS_WIN_TOOLCHAIN=0
+set GYP_MSVS_OVERRIDE_PATH=C:/Program Files (x86)/Microsoft Visual Studio 12.0
+set GYP_MSVS_VERSION=2013
+set WindowsSdkDir=C:/Program Files (x86)/Windows Kits/8.1
+```
+then
+```
+gn gen out\gn --args="is_debug=true cpu_arch=\"x86\""
+ninja -C out/gn base
+```
