@@ -39,7 +39,8 @@ struct isa::SafePoint {
   // ISA specific. For X64, each bit specifies whether holding object reference
   // or not for GPR, R0 to R15, holding value or not for FPR, XMM0 to XMM15.
   // Note: we save all GPR used FPR at safe point.
-  uint32_t register_usage;
+  std::vector<bool> register_usage;
+  std::vector<bool> stack_usage;
 };
 
 //////////////////////////////////////////////////////////////////////
