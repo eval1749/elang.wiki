@@ -11,8 +11,8 @@
 * AVX512ER not supported
 * AVX512F not supported
 * AVX512PF not supported
-* BMI1 not supported; ANDN, BEXTR, BLSI, BLSMSK, BLSR, **TZCNT**
-* BMI2 not supported; BZHI, MULX, PDEP, PEXT, RORX, SARX, SHRX, SHLX
+* [BMI1](http://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) not supported; ANDN, BEXTR, BLSI, BLSMSK, BLSR, **TZCNT**
+* [BMI2](http://en.wikipedia.org/wiki/Bit_Manipulation_Instruction_Sets) not supported; BZHI, MULX, PDEP, PEXT, RORX, SARX, SHRX, SHLX
 * CLFSH supported
 * **CMPXCHG16B supported**
 * CX8 supported
