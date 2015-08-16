@@ -41,9 +41,12 @@ cache_dir = None
 ```
 
 ## Work around for non-depot_tools toolchain
+Create empty batch file ```C:\Program Files (x86)\Windows Kits\8.1\bin\SetEnv.cmd```
+
 * http://crrev.com/789303002
 * http://crbug.com/353425 Chromium building is not portable
   * Exception: Environment variable "SYSTEMROOT" required to be set to valid path
+* https://code.google.com/p/gyp/issues/detail?id=471 Error about missing SYSTEMROOT environment variable with MSVC2013 Express
 
 ```
 set DEPOT_TOOLS_WIN_TOOLCHAIN=0
