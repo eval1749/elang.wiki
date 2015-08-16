@@ -41,9 +41,9 @@ cache_dir = None
 ```
 
 ## Work around for non-depot_tools toolchain
-http://crrev.com/789303002
-http://crbug.com/353425 Chromium building is not portable
-  Exception: Environment variable "SYSTEMROOT" required to be set to valid path
+* http://crrev.com/789303002
+* http://crbug.com/353425 Chromium building is not portable
+  * Exception: Environment variable "SYSTEMROOT" required to be set to valid path
 
 ```
 set DEPOT_TOOLS_WIN_TOOLCHAIN=0
